@@ -67,6 +67,20 @@ Former Australian Army Reserve Corporal with proven leadership, operational plan
 
 # RELEVANT EXPERIENCE
 
+## DevSecOps Engineer
+**Consunet**
+*Sep 2026 - Current*
+
+At Consunet, I have been building hands-on experience with on-premises infrastructure, supporting and automating environments using VMware vCenter/vSphere, Kubernetes, and Red Hat Enterprise Linux. I have also worked with Red Hat Satellite, Ansible, and Python to help maintain secure, reliable platform operations.
+
+- Designed an access-control system for servers providing shared services, including GitLab and Artifactory.
+- Diagnosed and resolved issues in GitLab CI/CD pipelines to improve build and deployment reliability.
+- Patched, maintained, and supported Kubernetes-hosted applications.
+- Generated, analysed, and investigated CVE reports to identify and address security risks.
+- Deployed and configured Red Hat Enterprise Linux infrastructure using Ansible in conjunction with Red Hat Satellite.
+- Developed a Python script using GitLab API to track base-image usage across multiple repositories and projects, supporting container image governance and vulnerability management.
+
+
 ## Cloud & Engineering Senior Consultant – AWS Platform Engineering
 **Deloitte**  
 *May 2023 – Jul 2026*  
