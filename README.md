@@ -68,7 +68,7 @@ Former Australian Army Reserve Corporal with proven leadership, operational plan
 # RELEVANT EXPERIENCE
 
 ## DevSecOps Engineer
-**Consunet**
+**Consunet**  
 *Sep 2026 - Current*
 
 At Consunet, I have been building hands-on experience with on-premises infrastructure, supporting and automating environments using VMware vCenter/vSphere, Kubernetes, and Red Hat Enterprise Linux. I have also worked with Red Hat Satellite, Ansible, and Python to help maintain secure, reliable platform operations.
